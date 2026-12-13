@@ -1,6 +1,6 @@
 # Carfax Used Car Listings & Dealer Inventory Dataset
 
-![Updated](https://img.shields.io/badge/updated-2026--12--12-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-8.9M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/carfax)
+![Updated](https://img.shields.io/badge/updated-2026--12--13-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-9.0M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/carfax)
 
 A sample of Carfax marketplace listings with vehicle specs, mileage, dealer ratings, history verification, reliability badges, and One Price value estimates.
 
@@ -21,7 +21,7 @@ A sample of Carfax marketplace listings with year, make, model, mileage, body st
 
 
 
-> **8,908,499** total records from 2025-11-16 to 2026-12-06, **up to 30,000** rows in this sample (0.34% of full dataset).
+> **8,964,526** total records from 2025-11-16 to 2026-12-13, **up to 30,000** rows in this sample (0.33% of full dataset).
 > Exported as one file per day, up to 1,000 rows each, last 30 days retained.
 
 ![Data Growth](car-listings/chart-growth.svg)
@@ -116,16 +116,16 @@ A sample of Carfax marketplace listings with year, make, model, mileage, body st
 
 | Value | Count | Share |
 | --- | --- | --- |
-| SUV | 3,721,160 | `████████░░░░░░░░░░░░` 41.8% |
-| Pickup | 1,914,505 | `████░░░░░░░░░░░░░░░░` 21.5% |
-| Sedan | 1,910,774 | `████░░░░░░░░░░░░░░░░` 21.4% |
-| Coupe | 311,978 | `█░░░░░░░░░░░░░░░░░░░` 3.5% |
-| Minivan | 263,868 | `█░░░░░░░░░░░░░░░░░░░` 3.0% |
-| Hatchback | 251,707 | `█░░░░░░░░░░░░░░░░░░░` 2.8% |
-| Wagon | 204,201 | `░░░░░░░░░░░░░░░░░░░░` 2.3% |
-| Convertible | 157,586 | `░░░░░░░░░░░░░░░░░░░░` 1.8% |
-| Van | 131,650 | `░░░░░░░░░░░░░░░░░░░░` 1.5% |
-| Chassis | 41,124 | `░░░░░░░░░░░░░░░░░░░░` 0.5% |
+| SUV | 3,763,860 | `████████░░░░░░░░░░░░` 42.0% |
+| Pickup | 1,915,906 | `████░░░░░░░░░░░░░░░░` 21.4% |
+| Sedan | 1,911,531 | `████░░░░░░░░░░░░░░░░` 21.3% |
+| Coupe | 314,923 | `█░░░░░░░░░░░░░░░░░░░` 3.5% |
+| Minivan | 266,680 | `█░░░░░░░░░░░░░░░░░░░` 3.0% |
+| Hatchback | 254,095 | `█░░░░░░░░░░░░░░░░░░░` 2.8% |
+| Wagon | 205,209 | `░░░░░░░░░░░░░░░░░░░░` 2.3% |
+| Convertible | 158,662 | `░░░░░░░░░░░░░░░░░░░░` 1.8% |
+| Van | 132,507 | `░░░░░░░░░░░░░░░░░░░░` 1.5% |
+| Chassis | 41,146 | `░░░░░░░░░░░░░░░░░░░░` 0.5% |
 
 </details>
 
@@ -136,16 +136,16 @@ A sample of Carfax marketplace listings with year, make, model, mileage, body st
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Ford | 1,129,855 | `████░░░░░░░░░░░░░░░░` 18.9% |
-| Chevrolet | 987,133 | `███░░░░░░░░░░░░░░░░░` 16.5% |
-| Toyota | 926,769 | `███░░░░░░░░░░░░░░░░░` 15.5% |
-| Honda | 620,420 | `██░░░░░░░░░░░░░░░░░░` 10.4% |
-| Nissan | 434,778 | `█░░░░░░░░░░░░░░░░░░░` 7.3% |
-| Jeep | 423,776 | `█░░░░░░░░░░░░░░░░░░░` 7.1% |
-| GMC | 410,511 | `█░░░░░░░░░░░░░░░░░░░` 6.9% |
-| Ram | 369,063 | `█░░░░░░░░░░░░░░░░░░░` 6.2% |
-| BMW | 359,019 | `█░░░░░░░░░░░░░░░░░░░` 6.0% |
-| Mercedes-Benz | 320,124 | `█░░░░░░░░░░░░░░░░░░░` 5.4% |
+| Ford | 1,135,076 | `████░░░░░░░░░░░░░░░░` 18.9% |
+| Chevrolet | 991,921 | `███░░░░░░░░░░░░░░░░░` 16.5% |
+| Toyota | 932,064 | `███░░░░░░░░░░░░░░░░░` 15.5% |
+| Honda | 624,192 | `██░░░░░░░░░░░░░░░░░░` 10.4% |
+| Nissan | 437,024 | `█░░░░░░░░░░░░░░░░░░░` 7.3% |
+| Jeep | 427,373 | `█░░░░░░░░░░░░░░░░░░░` 7.1% |
+| GMC | 412,457 | `█░░░░░░░░░░░░░░░░░░░` 6.9% |
+| Ram | 369,509 | `█░░░░░░░░░░░░░░░░░░░` 6.1% |
+| BMW | 361,634 | `█░░░░░░░░░░░░░░░░░░░` 6.0% |
+| Mercedes-Benz | 322,579 | `█░░░░░░░░░░░░░░░░░░░` 5.4% |
 
 </details>
 
@@ -156,11 +156,11 @@ A sample of Carfax marketplace listings with year, make, model, mileage, body st
 
 | Value | Count | Share |
 | --- | --- | --- |
-| FWD | 2,610,531 | `██████░░░░░░░░░░░░░░` 29.3% |
-| 4WD | 2,545,942 | `██████░░░░░░░░░░░░░░` 28.6% |
-| AWD | 2,501,453 | `██████░░░░░░░░░░░░░░` 28.1% |
-| RWD | 1,246,921 | `███░░░░░░░░░░░░░░░░░` 14.0% |
-| Unspecified | 3,712 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
+| FWD | 2,624,383 | `██████░░░░░░░░░░░░░░` 29.3% |
+| 4WD | 2,557,711 | `██████░░░░░░░░░░░░░░` 28.5% |
+| AWD | 2,525,630 | `██████░░░░░░░░░░░░░░` 28.2% |
+| RWD | 1,253,071 | `███░░░░░░░░░░░░░░░░░` 14.0% |
+| Unspecified | 3,730 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
 | 2WD | 1 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
 
 </details>
@@ -172,16 +172,16 @@ A sample of Carfax marketplace listings with year, make, model, mileage, body st
 
 | Value | Count | Share |
 | --- | --- | --- |
-| TX | 995,668 | `████░░░░░░░░░░░░░░░░` 20.6% |
-| CA | 927,821 | `████░░░░░░░░░░░░░░░░` 19.2% |
-| FL | 843,467 | `███░░░░░░░░░░░░░░░░░` 17.5% |
-| NC | 321,967 | `█░░░░░░░░░░░░░░░░░░░` 6.7% |
-| OH | 308,449 | `█░░░░░░░░░░░░░░░░░░░` 6.4% |
-| GA | 297,343 | `█░░░░░░░░░░░░░░░░░░░` 6.2% |
-| PA | 296,743 | `█░░░░░░░░░░░░░░░░░░░` 6.1% |
-| AZ | 289,911 | `█░░░░░░░░░░░░░░░░░░░` 6.0% |
-| IL | 277,233 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
-| CO | 274,768 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
+| TX | 1,001,902 | `████░░░░░░░░░░░░░░░░` 20.6% |
+| CA | 933,498 | `████░░░░░░░░░░░░░░░░` 19.2% |
+| FL | 848,478 | `███░░░░░░░░░░░░░░░░░` 17.4% |
+| NC | 324,212 | `█░░░░░░░░░░░░░░░░░░░` 6.7% |
+| OH | 310,463 | `█░░░░░░░░░░░░░░░░░░░` 6.4% |
+| GA | 299,298 | `█░░░░░░░░░░░░░░░░░░░` 6.2% |
+| PA | 298,858 | `█░░░░░░░░░░░░░░░░░░░` 6.1% |
+| AZ | 291,679 | `█░░░░░░░░░░░░░░░░░░░` 6.0% |
+| IL | 278,722 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
+| CO | 276,664 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
 
 </details>
 
@@ -192,9 +192,9 @@ A sample of Carfax marketplace listings with year, make, model, mileage, body st
 
 | Value | Count | Share |
 | --- | --- | --- |
-| GREAT | 2,982,044 | `█████████░░░░░░░░░░░` 42.9% |
-| GOOD | 2,309,593 | `███████░░░░░░░░░░░░░` 33.2% |
-| FAIR | 1,656,891 | `█████░░░░░░░░░░░░░░░` 23.8% |
+| GREAT | 3,006,589 | `█████████░░░░░░░░░░░` 43.0% |
+| GOOD | 2,323,331 | `███████░░░░░░░░░░░░░` 33.2% |
+| FAIR | 1,665,013 | `█████░░░░░░░░░░░░░░░` 23.8% |
 
 </details>
 
@@ -205,8 +205,8 @@ A sample of Carfax marketplace listings with year, make, model, mileage, body st
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Used | 8,907,719 | `████████████████████` 100.0% |
-| New | 841 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
+| Used | 8,963,681 | `████████████████████` 100.0% |
+| New | 845 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
 
 </details>
 
@@ -225,23 +225,23 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Car Listings
 
 
-[Listings with History Verification](https://rebrowser.net/products/datasets/carfax/car-listings/views/listings-with-history-verification) — 8,618,675 records
+[Listings with History Verification](https://rebrowser.net/products/datasets/carfax/car-listings/views/listings-with-history-verification) — 8,640,676 records
 
 ↳ `[{"sort":"currentPrice DESC"}]`
 
-[Clean Title No-Accident Listings](https://rebrowser.net/products/datasets/carfax/car-listings/views/clean-title-no-accidents) — 5,853,903 records
+[Clean Title No-Accident Listings](https://rebrowser.net/products/datasets/carfax/car-listings/views/clean-title-no-accidents) — 5,869,308 records
 
 ↳ `[{"field":"noAccidents","op":"isTrue"},{"sort":"currentPrice DESC"}]`
 
-[New Vehicle Listings](https://rebrowser.net/products/datasets/carfax/car-listings/views/new-vehicle-listings) — 791 records
+[New Vehicle Listings](https://rebrowser.net/products/datasets/carfax/car-listings/views/new-vehicle-listings) — 796 records
 
 ↳ `[{"field":"vehicleCondition","op":"is","value":"New"},{"sort":"currentPrice DESC"}]`
 
-[Advantage Dealer Listings](https://rebrowser.net/products/datasets/carfax/car-listings/views/advantage-dealers) — 8,522,657 records
+[Advantage Dealer Listings](https://rebrowser.net/products/datasets/carfax/car-listings/views/advantage-dealers) — 8,544,355 records
 
 ↳ `[{"field":"advantage","op":"isTrue"},{"sort":"sellerRating DESC"}]`
 
-[One-Owner Vehicle Listings](https://rebrowser.net/products/datasets/carfax/car-listings/views/one-owner-vehicles) — 4,431,098 records
+[One-Owner Vehicle Listings](https://rebrowser.net/products/datasets/carfax/car-listings/views/one-owner-vehicles) — 4,443,294 records
 
 ↳ `[{"field":"oneOwner","op":"isTrue"},{"sort":"mileage ASC"}]`
 
