@@ -192,21 +192,21 @@
     "name": "mpgCity",
     "type": "float",
     "description": "City fuel economy in MPG",
-    "fillRate": 89,
+    "fillRate": 90,
     "premium": false
   },
   {
     "name": "mpgHighway",
     "type": "float",
     "description": "Highway fuel economy in MPG",
-    "fillRate": 89,
+    "fillRate": 90,
     "premium": false
   },
   {
     "name": "mpgCombined",
     "type": "float",
     "description": "Combined fuel economy in MPG",
-    "fillRate": 89,
+    "fillRate": 90,
     "premium": false
   },
   {
@@ -255,7 +255,7 @@
     "name": "imageCount",
     "type": "float",
     "description": "Number of listing photos",
-    "fillRate": 93,
+    "fillRate": 94,
     "premium": false
   },
   {
@@ -430,14 +430,14 @@
     "name": "images",
     "type": "array",
     "description": "Array of large image URLs",
-    "fillRate": 93,
+    "fillRate": 94,
     "premium": true
   },
   {
     "name": "imagesCount",
     "type": "float",
     "description": "Number of listing images",
-    "fillRate": 93,
+    "fillRate": 94,
     "premium": false
   },
   {
