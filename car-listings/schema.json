@@ -192,21 +192,21 @@
     "name": "mpgCity",
     "type": "float",
     "description": "City fuel economy in MPG",
-    "fillRate": 90,
+    "fillRate": 89,
     "premium": false
   },
   {
     "name": "mpgHighway",
     "type": "float",
     "description": "Highway fuel economy in MPG",
-    "fillRate": 90,
+    "fillRate": 89,
     "premium": false
   },
   {
     "name": "mpgCombined",
     "type": "float",
     "description": "Combined fuel economy in MPG",
-    "fillRate": 90,
+    "fillRate": 89,
     "premium": false
   },
   {
@@ -493,7 +493,7 @@
     "name": "sortScore",
     "type": "float",
     "description": "CARFAX listing sort/ranking score",
-    "fillRate": 100,
+    "fillRate": 99,
     "premium": false
   },
   {
